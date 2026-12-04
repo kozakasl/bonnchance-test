@@ -1,7 +1,7 @@
 const consentForm=document.querySelector('#consent-form');
 if(consentForm){
   const plans={
-    beauty:{name:'美と健康プラン',url:'https://square.link/u/mhQKFWxe'},
+    beauty:{name:'美と健康プラン',url:'https://square.link/u/Qqiyrb6A'},
     diet:{name:'ダイエットプラン',url:'https://square.link/u/cJ6EhNJ7'}
   };
   const planKey=new URLSearchParams(window.location.search).get('plan');
